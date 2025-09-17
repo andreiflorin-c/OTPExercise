@@ -1,0 +1,33 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code settings
+.vscode/
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Dotnet tools
+.tools/
+
+# Test results
+TestResults/
+*.TestResults/
+
+# Publish output
+publish/
+
+CopilotIndices/
+.vs
